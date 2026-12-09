@@ -19,6 +19,6 @@ My research combines linguistics with statistics and computer science, focusing 
 
 ### Approach
 
-A linguistic measure should be something others can check: defined in writing, linked to the literature, and compared with published results wherever possible.
+I aim for research that others can check: methods written out, sources cited, and results that can be reproduced from open code.
 
 **Tools:** Python · spaCy · NLTK · pandas · NumPy · pytest · LaTeX
